@@ -51,4 +51,4 @@ Open index.html in your browser
 
 ## Author
 
-Shreya Bhigarkar
+Shreya Bhingarkar
